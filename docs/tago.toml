@@ -1,0 +1,10 @@
+title       = "hr"
+baseURL     = "https://hackerrank-cli.tamnd.com/"
+description = "Browse HackerRank programming challenges"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/hackerrank-cli"
